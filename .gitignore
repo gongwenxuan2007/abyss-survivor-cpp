@@ -1,0 +1,26 @@
+# 编译产物
+build/
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# 第三方预编译库（体积大，不入库；README 说明如何获取）
+SFML-2.6.2/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
